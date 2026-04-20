@@ -1,0 +1,11 @@
+flask
+flask-cors
+nltk
+numpy
+pandas
+pillow
+rapidocr-onnxruntime
+requests
+scipy
+scikit-learn
+openpyxl

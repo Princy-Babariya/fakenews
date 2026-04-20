@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+results/model_metrics.json
+
+veritas-beacon-ui/node_modules/
+veritas-beacon-ui/dist/
+veritas-beacon-ui/.env
+
+.DS_Store
+Thumbs.db
